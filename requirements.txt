@@ -1,0 +1,9 @@
+# Core dependencies
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# Optional (only if using Jupyter notebooks)
+jupyter
